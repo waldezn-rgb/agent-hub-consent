@@ -1,7 +1,7 @@
 // Tela de consentimento do AGENT-HUB (revisada pelo Bit, #021).
 // Chave PÚBLICA (anon/publishable): preencher na hospedagem. Nunca colocar service_role aqui.
 const SUPABASE_URL = "https://iesfrmvgdoraeyysmqle.supabase.co";
-const SUPABASE_ANON_KEY = "COLE_AQUI_A_CHAVE_PUBLICA";
+const SUPABASE_ANON_KEY = "sb_publishable_rCBouJaAx4ReQztDHpVQUg_Kl4MD1D7";
 // Únicos retornos aceitos (iguais aos cadastrados nos clientes do OAuth Server).
 // O segundo é o do Claude Code, com --callback-port 8787 (só atende neste computador).
 const RETORNOS_PERMITIDOS = [
