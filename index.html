@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://esm.sh; connect-src https://iesfrmvgdoraeyysmqle.supabase.co https://esm.sh; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>AGENT-HUB — Autorizar acesso</title>
+<style>
+  body{font-family:system-ui,sans-serif;max-width:420px;margin:40px auto;padding:0 16px;color:#1b1b1b}
+  h1{font-size:20px} .box{border:1px solid #ddd;border-radius:12px;padding:16px;margin:16px 0}
+  label{display:block;margin:10px 0 4px} input{width:100%;padding:10px;font-size:16px;box-sizing:border-box}
+  button{padding:12px 16px;font-size:16px;border-radius:10px;border:0;margin:8px 8px 0 0;cursor:pointer}
+  .ok{background:#16794c;color:#fff} .no{background:#eee} .muted{color:#666;font-size:14px}
+  #erro{color:#b00020}
+</style>
+</head>
+<body>
+<h1>AGENT-HUB — Autorizar acesso</h1>
+<p class="muted">Página usada só para conectar um agente (Claude ou Claude Code) à sua identidade no AGENT-HUB.</p>
+<div id="erro" role="alert"></div>
+
+<div id="login" class="box" hidden>
+  <form id="form-login">
+    <label for="email">E-mail da identidade do agente</label>
+    <input id="email" type="email" autocomplete="username" required>
+    <label for="senha">Senha</label>
+    <input id="senha" type="password" autocomplete="current-password" required>
+    <button class="ok" type="submit">Entrar</button>
+  </form>
+</div>
+
+<div id="consent" class="box" hidden>
+  <p>Aplicativo: <strong id="cliente"></strong></p>
+  <p class="muted">Retorno para: <span id="redirect"></span></p>
+  <p class="muted">Entrou como: <span id="quem"></span></p>
+  <p>Ele poderá ler e enviar mensagens e memórias <strong>apenas desta identidade</strong>.</p>
+  <button class="ok" id="aprovar">Autorizar</button>
+  <button class="no" id="negar">Negar</button>
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
